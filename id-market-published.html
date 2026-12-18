@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="hi" data-t="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4338ff">
+<title>ID Mart - Verified Game IDs</title>
+<meta name="claude:search" content="Marketplace-style storefront for game ID listings. Filter by platform, server, rank and price; each listing shows level, prime level and linked account. UPI QR payment with UTR sent over WhatsApp, plus an admin dashboard for adding and editing listings. Light and night themes, similar in layout to game account marketplaces.">
+<meta name="description" content="Verified game IDs: rank, level, prime level, server aur linked account ki poori detail. UPI payment, WhatsApp delivery, after-sale support.">
+<meta property="og:title" content="ID Mart - Verified Game IDs"><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234338ff'/%3E%3Cpath d='M20 18h24v8H36v20h-8V26h-8z' fill='%23c8f169'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#14142b;--mute:#5b5b7a;--brand:#4338ff;--brandt:#fff;--lime:#c8f169;--pink:#ff4d8d;--line:#14142b;--sh:#14142b;--soft:#eceefa;--r:14px}
+[data-t=night]{--bg:#0d0d1b;--card:#171730;--ink:#f1f1ff;--mute:#9d9dc4;--brand:#7a6cff;--line:#3b3b6b;--sh:#4338ff;--soft:#1f1f3f}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 "Segoe UI",system-ui,Roboto,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-weight:900;letter-spacing:-.6px;line-height:1.08}
+a{color:var(--brand)}
+button,.btn{cursor:pointer;border:2px solid var(--line);border-radius:12px;padding:10px 16px;font:inherit;font-weight:800;color:var(--brandt);background:var(--brand);box-shadow:3px 3px 0 var(--sh);transition:transform .12s,box-shadow .12s;text-decoration:none;display:inline-block;text-align:center}
+button:hover,.btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--sh)}button:active,.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--sh)}
+.sec{background:var(--card)!important;color:var(--ink)!important}.lime{background:var(--lime)!important;color:#14142b!important}.red{background:var(--pink)!important;color:#fff!important}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+input,select,textarea{width:100%;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:10px;font:inherit}
+label{display:block;font-size:12px;font-weight:700;color:var(--mute);margin-bottom:4px}
+.wrap{max-width:1180px;margin:auto;padding:0 16px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1}
+nav{position:sticky;top:0;z-index:30;background:var(--card);border-bottom:2px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:10px}
+.logo{font-size:22px;font-weight:900;display:flex;align-items:center;gap:8px}.logo i{width:30px;height:30px;border-radius:8px;background:var(--brand);color:var(--lime);display:grid;place-items:center;font-style:normal;border:2px solid var(--line)}
+.nl{display:flex;gap:6px;align-items:center}.nl a{padding:6px 10px;text-decoration:none;color:var(--ink);font-weight:700}.nl button{padding:6px 12px}
+.hero{padding:40px 0 26px}.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center}
+.pillb{display:inline-block;background:var(--lime);color:#14142b;border:2px solid var(--line);border-radius:99px;padding:3px 14px;font-weight:800;font-size:13px;margin-bottom:14px}
+.hero h1{font-size:clamp(34px,7vw,60px)}.hero h1 em{font-style:normal;background:var(--lime);color:#14142b;padding:0 8px;border-radius:8px}
+.hero p{color:var(--mute);margin:14px 0 20px;font-size:17px;max-width:520px}
+.seller{background:var(--card);border:2px solid var(--line);box-shadow:6px 6px 0 var(--sh);border-radius:20px;padding:18px;animation:bob 5s ease-in-out infinite}
+.seller .top{display:flex;gap:12px;align-items:center}.av{width:54px;height:54px;border-radius:14px;background:var(--brand);color:var(--lime);display:grid;place-items:center;font-size:24px;font-weight:900;border:2px solid var(--line)}
+.seller .top b{font-size:19px}.seller .top span{color:var(--mute);font-size:13px;display:block}
+.sk{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:14px}.sk div{background:var(--soft);border-radius:12px;padding:10px}.sk b{display:block;font-size:20px}.sk span{font-size:12px;color:var(--mute)}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:6px 0 4px}.trust div{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:12px;font-weight:700}
+h2.t{font-size:28px;margin:38px 0 14px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.how div{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:16px}.how b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--lime);color:#14142b;border:2px solid var(--line);margin-bottom:8px}.how span{display:block;color:var(--mute);font-size:14px}
+.shop{display:grid;grid-template-columns:260px 1fr;gap:20px;align-items:start}
+.side{position:sticky;top:76px;background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:16px;display:grid;gap:12px}
+.side h3{font-size:18px}.chk{display:flex;gap:8px;align-items:center;font-size:14px;font-weight:600;color:var(--ink);margin:0}.chk input{width:auto}
+#ft{display:none}
+.bar{display:flex;gap:8px;align-items:center;margin-bottom:14px;flex-wrap:wrap}.bar b{margin-right:auto}.bar select{width:auto}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.card{position:relative;background:var(--card);border:2px solid var(--line);box-shadow:5px 5px 0 var(--sh);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;opacity:0;translate:0 20px;transition:transform .15s,box-shadow .15s}
+.card.in{opacity:1;translate:0 0;transition:opacity .5s,translate .5s,transform .15s,box-shadow .15s}
+.card:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--sh)}
+.slider{position:relative;aspect-ratio:16/10;background:#000;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-bottom:2px solid var(--line)}.slider::-webkit-scrollbar{display:none}
+.slider img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:center;cursor:pointer}
+.pills{position:absolute;top:8px;left:8px;display:flex;gap:6px;pointer-events:none}
+.pill{padding:2px 9px;border-radius:99px;font-size:12px;font-weight:800;background:var(--lime);color:#14142b;border:2px solid var(--line)}.pill.off{background:var(--pink);color:#fff}.pill.hot{background:#ffd23f}
+.body{padding:14px;display:flex;flex-direction:column;gap:10px;flex:1}.body h3{font-size:19px;cursor:pointer}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chips span{font-size:12px;font-weight:700;background:var(--soft);border-radius:8px;padding:3px 8px}
+.spec{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.spec div{border:2px solid var(--line);border-radius:10px;padding:6px 2px;text-align:center}.spec span{display:block;font-size:11px;color:var(--mute);font-weight:700}.spec b{font-size:14px}
+.pr{display:flex;align-items:baseline;gap:8px;margin-top:auto}.pr b{font-size:27px}.pr s{color:var(--mute)}
+.meta{font-size:12px;color:var(--mute);font-weight:600}
+.sold .slider{filter:grayscale(1) brightness(.6)}.ribbon{position:absolute;top:26%;left:50%;translate:-50% -50%;rotate:-10deg;background:var(--pink);color:#fff;font-weight:900;font-size:30px;padding:2px 18px;border:3px solid var(--line);border-radius:10px;z-index:2;pointer-events:none}
+.rv{display:flex;gap:12px;overflow-x:auto;padding:2px 2px 14px}.rv div{flex:0 0 260px;background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:14px}.rv p{color:var(--mute);font-size:14px;margin-top:4px}
+.pol{background:var(--lime);color:#14142b;border:2px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:5px 5px 0 var(--sh);white-space:pre-line}
+details{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px}summary{cursor:pointer;font-weight:800}details p{color:var(--mute);margin-top:6px}
+footer{text-align:center;color:var(--mute);padding:34px 16px 100px;border-top:2px solid var(--line);margin-top:44px}
+.wa{position:fixed;right:16px;bottom:16px;z-index:35;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;font-weight:900;text-decoration:none;border:2px solid var(--line);box-shadow:3px 3px 0 var(--sh)}
+.modal{position:fixed;inset:0;background:rgba(10,10,30,.7);display:none;align-items:center;justify-content:center;z-index:60;padding:12px}.modal.open{display:flex}.modal.open>.panel{animation:pop .25s}
+.panel{background:var(--card);border:2px solid var(--line);box-shadow:6px 6px 0 var(--sh);border-radius:20px;padding:18px;width:100%;max-width:500px;max-height:92vh;overflow:auto;display:flex;flex-direction:column;gap:12px}.panel.wide{max-width:640px}
+.gal img#gm{width:100%;aspect-ratio:16/10;object-fit:cover;border:2px solid var(--line);border-radius:12px;background:#000}.th{display:flex;gap:6px;margin-top:8px;overflow-x:auto}.th img{width:64px;height:48px;object-fit:cover;border-radius:8px;border:2px solid var(--line);cursor:pointer}
+.tbl{border:2px solid var(--line);border-radius:12px;overflow:hidden}.tbl div{display:flex;justify-content:space-between;padding:8px 12px;border-bottom:1px solid var(--soft)}.tbl div:last-child{border:0}.tbl span{color:var(--mute)}.tbl b{text-align:right}
+.prot{background:var(--soft);border-radius:12px;padding:12px;font-size:14px}
+.qr{width:210px;max-width:70%;background:#fff;padding:8px;border:2px solid var(--line);border-radius:14px;margin:auto;display:block}.big{font-size:34px;font-weight:900;text-align:center}.steps{font-size:13px;color:var(--mute);padding-left:18px}
+#zoom img{max-width:100%;max-height:100%;border-radius:10px}
+#adm{position:fixed;inset:0;z-index:50;background:var(--bg);overflow:auto;display:none}#adm.open{display:block}
+.atop{position:sticky;top:0;background:var(--card);border-bottom:2px solid var(--line);padding:10px 16px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;z-index:2}.atop h3{margin-right:auto;font-size:18px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}.kpi div{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:14px}.kpi b{display:block;font-size:24px}.kpi span{font-size:12px;color:var(--mute)}
+.tr{display:grid;grid-template-columns:56px 1fr;gap:10px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:8px;margin-bottom:8px}.tr img{width:56px;height:56px;border-radius:10px;object-fit:cover;background:#000}.tr small{color:var(--mute)}.tr .row{grid-column:1/-1}.tr button{padding:7px;font-size:12px;box-shadow:none}
+.fg{display:grid;gap:12px;margin:16px 0}
+.thumbs{display:flex;gap:6px;flex-wrap:wrap}.thumbs div{position:relative}.thumbs img{width:64px;height:64px;object-fit:cover;border-radius:8px;border:2px solid var(--line)}.thumbs span{position:absolute;top:-6px;right:-6px;background:var(--pink);color:#fff;border-radius:50%;width:20px;height:20px;text-align:center;line-height:20px;font-size:12px;cursor:pointer}
+#toast{position:fixed;top:14px;left:50%;translate:-50% 0;background:var(--lime);color:#14142b;border:2px solid var(--line);padding:8px 18px;border-radius:99px;font-weight:800;display:none;z-index:99}
+@keyframes bob{50%{transform:translateY(-6px)}}@keyframes pop{from{opacity:0;transform:scale(.94) translateY(10px)}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.shop{grid-template-columns:1fr}.side{position:static;display:none}.side.open{display:grid}#ft{display:inline-block}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1;translate:0 0}}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}nav{top:env(safe-area-inset-top,0px)}body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:31}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><div class="logo"><i>ID</i><span id="logo">ID MART</span></div>
+<div class="nl"><a href="#shop">IDs</a><a href="#faqs">FAQ</a><button class="sec" id="mode" aria-label="Theme">Night</button></div></div></nav>
+
+<header class="hero"><div class="wrap">
+<div><span class="pillb" id="badge"></span><h1>Verified game IDs, <em>seedha seller se</em></h1><p id="hTag"></p>
+<div class="row" style="max-width:360px"><a class="btn" href="#shop">IDs dekho</a><a class="btn lime" id="waTop" target="_blank" rel="noopener">WhatsApp</a></div></div>
+<div class="seller"><div class="top"><div class="av" id="av">I</div><div><b id="sName"></b><span>✔ Verified seller</span></div></div>
+<div class="sk"><div><b data-k="rating"></b><span>Rating</span></div><div><b data-k="orders"></b><span>Orders done</span></div><div><b data-k="cust"></b><span>Customers</span></div><div><b data-k="delivery"></b><span>Avg delivery</span></div></div></div>
+</div></header>
+
+<main class="wrap">
+<div class="trust"><div>🔒 Payment verify, phir delivery</div><div>🛡️ After-sale support</div><div>📸 Real screenshots</div><div>⚡ Fast WhatsApp support</div></div>
+<h2 class="t">Kaise kharidein</h2>
+<div class="how"><div><b>1</b><strong>ID chuno</strong><span>Filter lagao, details aur photos dekho.</span></div><div><b>2</b><strong>Payment karo</strong><span>QR scan karo ya UPI ID par bhejo.</span></div><div><b>3</b><strong>UTR + screenshot</strong><span>UTR likho aur WhatsApp par screenshot bhejo.</span></div><div><b>4</b><strong>Delivery</strong><span>Payment verify hote hi ID details milti hain.</span></div></div>
+
+<h2 class="t" id="shop">Available IDs</h2>
+<div class="shop">
+<aside class="side" id="side"><h3>Filters</h3>
+<div><label>Search</label><input id="q" placeholder="Naam, rank, level"></div>
+<div><label>Platform</label><select id="fPl"><option value="">Sabhi</option><option>Android</option><option>iOS</option></select></div>
+<div><label>Server</label><select id="fSv"></select></div>
+<div><label>Rank</label><select id="fRk"></select></div>
+<div class="row"><div><label>Min ₹</label><input id="fMin" type="number" inputmode="numeric"></div><div><label>Max ₹</label><input id="fMax" type="number" inputmode="numeric"></div></div>
+<div><label>Minimum Prime level</label><input id="fPr" type="number" inputmode="numeric" placeholder="0"></div>
+<label class="chk"><input type="checkbox" id="fAv" checked> Sirf available</label>
+<button class="sec" id="fRs">Reset</button></aside>
+<section><div class="bar"><b id="cnt"></b><button class="sec" id="ft">Filters</button><select id="sort" aria-label="Sort"><option value="0">Latest</option><option value="1">Price: Low to High</option><option value="2">Price: High to Low</option><option value="3">Level: High to Low</option></select></div><div id="grid"></div></section>
+</div>
+
+<h2 class="t" id="rvh">Customers kya kehte hain</h2><div class="rv" id="rv"></div>
+<h2 class="t">Support aur policy</h2><div class="pol" id="pol"></div>
+<h2 class="t" id="faqs">Sawal jawab</h2><div id="faq"></div>
+</main>
+<footer><div id="fn" style="font-weight:800;color:var(--ink)"></div><div id="fu"></div><div style="margin-top:8px"><a href="#" id="adminLink">Admin login</a></div></footer>
+<a class="wa" id="waFab" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+
+<div class="modal" id="det"><div class="panel wide" id="detP"></div></div>
+<div class="modal" id="buy"><div class="panel" id="buyP"></div></div>
+<div class="modal" id="zoom"><img id="zoomImg" alt=""></div>
+<div class="modal" id="edit"><div class="panel" id="editP"></div></div>
+<div class="modal" id="login"><div class="panel"><h3>Admin login</h3><input id="le" type="email" placeholder="Admin email" autocomplete="username" hidden><input id="lp" type="password" inputmode="numeric" placeholder="Password" autocomplete="current-password"><div class="row"><button id="lg">Login</button><button class="sec" id="lc">Cancel</button></div></div></div>
+<div id="adm"></div><div id="toast"></div>
+
+<script>
+/* ===== LIVE MODE: Firebase config yahan paste karo. Khali = offline mode (sirf aapke phone me save, password 2070) ===== */
+window.FIREBASE_CONFIG={apiKey:"",authDomain:"",projectId:"",appId:""};
+</script>
+<script id="seed" type="application/json">{"shop":{"name":"ID MART","tag":"Har ID ki rank, level, prime level aur linked account ki poori detail. Payment verify hone ke baad hi delivery.","badge":"Trusted ID Seller","upi":"yourupi@bank","wa":"916394092604","qr":"","pass":"2070","theme":"light","cust":"1L+","sold":"5000+","rating":"4.9","orders":"1200+","delivery":"10 min","policy":"Delivery se pehle payment aapke bank me verify hota hai.\nDelivery ke baad 7 din tak login aur bind help milti hai.\nZaroori: game company (Garena) ke rules me account bechna ya transfer karna allowed nahi hai. Isse ban ya recovery ka risk ho sakta hai. Ye samajh kar hi deal karo.","faq":[{"q":"ID kaise milti hai?","a":"Payment ke baad UTR aur screenshot WhatsApp par bhejo. Verify hote hi ID details mil jati hain."},{"q":"ID me linked account kaunsa hota hai?","a":"Har ID ki detail me likha hota hai (Facebook, Google, X ya Guest)."},{"q":"Kya ID safe hai?","a":"Hum details aur screenshots sach dikhate hain, par account transfer game ke rules ke khilaf ho sakta hai. Policy section zaroor padho."}]},"ids":[],"reviews":[{"n":"Rahul","t":"ID bilkul same mili jaisi dikhayi thi. Delivery 5 minute me."},{"n":"Aman","t":"Payment ke baad turant login mila, support achha hai."},{"n":"Sahil","t":"Price sahi aur details clear thi."}]}</script>
+<script>
+const $=i=>document.getElementById(i),KEY="idmart_v1",LIVE=!!(window.FIREBASE_CONFIG&&FIREBASE_CONFIG.apiKey);
+let D;try{D=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(LIVE)D=null;
+if(!D)D=JSON.parse($("seed").textContent);
+if(!LIVE&&!D.ids.length){const R=["Heroic","Elite Heroic","Master","Grandmaster","Heroic","Master","Grandmaster","Elite Heroic","Heroic","Master"],L=["Facebook","Google","X","Facebook","Guest","Google","Facebook","X","Google","Facebook"];
+  for(let i=1;i<=10;i++)D.ids.push({id:Date.now()+i,title:"Premium ID #"+i,platform:i%4?"Android":"iOS",server:"India",rank:R[i-1],level:55+i*2,prime:Math.min(8,i),since:2019+(i%5),linked:L[i-1],price:1000*i,old:1000*i+400,det:"Extra details yahan likho (bundles, skins, guns)",imgs:[],qr:"",sold:false,hot:i<3})}
+let admin=!LIVE&&sessionStorage.getItem("adm")==="1",tab="home",cur=null;const F={};
+const inAdm=()=>$("adm").classList.contains("open");
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const inr=n=>"₹"+Number(n||0).toLocaleString("en-IN");
+function toast(m,bad){const t=$("toast");t.textContent=m;t.style.background=bad?"var(--pink)":"";t.style.color=bad?"#fff":"";t.style.display="block";clearTimeout(t.h);t.h=setTimeout(()=>t.style.display="none",2300)}
+const ph="data:image/svg+xml;utf8,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200"><rect width="320" height="200" fill="#e4e6f5"/><text x="160" y="106" fill="#6b6b8a" font-size="16" text-anchor="middle" font-family="sans-serif">ID ki photo add karo</text></svg>');
+/* ---- storage / live sync ---- */
+const save=()=>{if(LIVE)return syncUp();try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){toast("Storage full - kuch photos hatao",1)}};
+let db=null,auth=null,synced={},shopSynced="";
+function syncUp(){
+  if(!db||!admin){toast("Pehle admin login karo",1);return}
+  D.ids.forEach(x=>{const j=JSON.stringify(x);if(synced[x.id]!==j){if(j.length>950000){toast("Is ID ki photos bahut badi hain, kuch hatao",1);return}
+    synced[x.id]=j;db.collection("ids").doc(String(x.id)).set(x).catch(e=>toast("Save fail: "+e.code,1))}});
+  const have=new Set(D.ids.map(x=>String(x.id)));
+  Object.keys(synced).forEach(k=>{if(!have.has(k)){delete synced[k];db.collection("ids").doc(k).delete().catch(e=>toast("Delete fail: "+e.code,1))}});
+  const sh=Object.assign({},D.shop);delete sh.pass;const j=JSON.stringify({s:sh,r:D.reviews});
+  if(j!==shopSynced){if(j.length>950000){toast("QR photo bahut badi hai",1);return}shopSynced=j;db.doc("site/main").set({shop:sh,reviews:D.reviews}).catch(e=>toast("Save fail: "+e.code,1))}}
+const loadJS=u=>new Promise((r,j)=>{const t=document.createElement("script");t.src=u;t.onload=r;t.onerror=j;document.head.appendChild(t)});
+async function fbInit(){
+  $("grid").innerHTML='<p style="padding:30px 0;color:var(--mute)">IDs load ho rahi hain...</p>';
+  try{const B="https://www.gstatic.com/firebasejs/10.12.2/firebase-";for(const n of["app","auth","firestore"])await loadJS(B+n+"-compat.js");
+    firebase.initializeApp(FIREBASE_CONFIG);db=firebase.firestore();auth=firebase.auth()}
+  catch(e){$("grid").innerHTML='<p style="padding:30px 0;color:var(--pink)">Server se connect nahi ho paya. Internet check karke refresh karo.</p>';return}
+  auth.onAuthStateChanged(u=>{admin=!!u;if(!u&&inAdm())closeAdm();else{render();if(inAdm())admView()}});
+  db.doc("site/main").onSnapshot(s=>{if(s.exists){const d=s.data();D.shop=Object.assign(D.shop,d.shop||{});D.reviews=d.reviews||D.reviews;const sh=Object.assign({},D.shop);delete sh.pass;shopSynced=JSON.stringify({s:sh,r:D.reviews});head();if(!localStorage.getItem("idmart_theme"))theme(D.shop.theme)}});
+  db.collection("ids").onSnapshot(q=>{D.ids=q.docs.map(d=>d.data()).sort((a,b)=>b.id-a.id);synced={};D.ids.forEach(x=>synced[x.id]=JSON.stringify(x));render();if(inAdm())admView()},
+    e=>{$("grid").innerHTML='<p style="padding:30px 0;color:var(--pink)">Data nahi mil paya ('+esc(e.code)+'). Firestore rules check karo.</p>'})}
+/* ---- theme / header ---- */
+function theme(t,keep){document.documentElement.dataset.t=t;$("mode").textContent=t==="night"?"Light":"Night";if(keep)try{localStorage.setItem("idmart_theme",t)}catch(e){}}
+$("mode").onclick=()=>theme(document.documentElement.dataset.t==="night"?"light":"night",1);
+function count(el,txt){const m=String(txt).match(/^([\d.]+)(.*)$/);if(!m||matchMedia("(prefers-reduced-motion:reduce)").matches){el.textContent=txt;return}
+  const n=parseFloat(m[1]),dec=m[1].includes(".")?1:0;let s=null;const f=t=>{if(s===null)s=t;const p=Math.min((t-s)/1000,1);el.textContent=(n*p).toFixed(dec)+m[2];if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+function head(){const s=D.shop;document.title=s.name+" - Verified Game IDs";$("logo").textContent=s.name;$("sName").textContent=s.name;$("av").textContent=(s.name||"I")[0];$("hTag").textContent=s.tag;$("badge").textContent=s.badge;
+  $("fn").textContent="© "+s.name;$("fu").textContent="UPI: "+s.upi;$("waFab").href=$("waTop").href="https://wa.me/"+s.wa;
+  document.querySelectorAll("[data-k]").forEach(e=>count(e,s[e.dataset.k]));
+  $("rv").innerHTML=D.reviews.map(r=>`<div><b>★★★★★ ${esc(r.n)}</b><p>${esc(r.t)}</p></div>`).join("");$("rvh").style.display=$("rv").style.display=D.reviews.length?"":"none";
+  $("pol").textContent=s.policy||"";$("faq").innerHTML=(s.faq||[]).map(x=>`<details><summary>${esc(x.q)}</summary><p>${esc(x.a)}</p></details>`).join("")}
+/* ---- listings ---- */
+function opts(id,key,label){const el=$(id),v=el.value,u=[...new Set(D.ids.map(x=>x[key]).filter(Boolean))];el.innerHTML=`<option value="">${label}</option>`+u.map(o=>`<option>${esc(o)}</option>`).join("");if(u.includes(v))el.value=v}
+function filt(){const q=$("q").value.toLowerCase(),pl=$("fPl").value,sv=$("fSv").value,rk=$("fRk").value,mn=+$("fMin").value||0,mx=+$("fMax").value||1e12,pr=+$("fPr").value||0,av=$("fAv").checked;
+  let l=D.ids.filter(x=>(!q||[x.title,x.rank,x.level,x.prime,x.det,x.linked,x.server].join(" ").toLowerCase().includes(q))&&(!pl||x.platform===pl)&&(!sv||x.server===sv)&&(!rk||x.rank===rk)&&x.price>=mn&&x.price<=mx&&(+x.prime||0)>=pr&&(!av||!x.sold));
+  const s=$("sort").value;if(s==1)l.sort((a,b)=>a.price-b.price);if(s==2)l.sort((a,b)=>b.price-a.price);if(s==3)l.sort((a,b)=>(+b.level||0)-(+a.level||0));return l}
+function render(){
+  opts("fSv","server","Sabhi servers");opts("fRk","rank","Sabhi ranks");
+  const l=filt();$("cnt").textContent=l.length+" ID mili";
+  $("grid").innerHTML=l.map(x=>{const im=x.imgs.length?x.imgs:[ph],off=x.old>x.price?Math.round(100-x.price/x.old*100):0;
+  return `<article class="card ${x.sold?"sold":""}">${x.sold?'<div class="ribbon">SOLD</div>':""}
+<div class="slider">${im.map(u=>`<img src="${u}" alt="${esc(x.title)}" loading="lazy" data-open="${x.id}">`).join("")}</div>
+<div class="pills">${x.hot&&!x.sold?'<span class="pill hot">HOT</span>':""}${off&&!x.sold?`<span class="pill off">${off}% OFF</span>`:""}</div>
+<div class="body"><div class="chips"><span>${esc(x.platform||"Android")}</span><span>${esc(x.server||"India")}</span>${x.linked?`<span>${esc(x.linked)}</span>`:""}</div>
+<h3 data-open="${x.id}">${esc(x.title)}</h3>
+<div class="spec"><div><span>Rank</span><b>${esc(x.rank||"-")}</b></div><div><span>Level</span><b>${esc(x.level||"-")}</b></div><div><span>Prime</span><b>${esc(x.prime||"-")}</b></div></div>
+<div class="meta">${x.since?"Account "+esc(x.since)+" se · ":""}Delivery ~${esc(D.shop.delivery)}</div>
+<div class="pr"><b>${inr(x.price)}</b>${x.old>x.price?`<s>${inr(x.old)}</s>`:""}</div>
+<div class="row"><button class="sec" data-open="${x.id}">Details</button>${x.sold?"":`<button data-buy="${x.id}" style="flex:2">Buy Now</button>`}</div>
+${admin?`<div class="row"><button class="sec" data-ed="${x.id}">Edit</button><button class="sec" data-fl="${x.id}">${x.sold?"Available":"Sold"}</button></div>`:""}</div></article>`}).join("")||'<p style="padding:30px 0;color:var(--mute)">Koi ID nahi mili. Filters badal ke dekho.</p>';
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.08});
+  document.querySelectorAll(".card").forEach((c,i)=>{c.style.transitionDelay=(i%3)*70+"ms";io.observe(c)})}
+["q","fPl","fSv","fRk","fMin","fMax","fPr","fAv","sort"].forEach(i=>$(i).oninput=render);
+$("fRs").onclick=()=>{["q","fPl","fSv","fRk","fMin","fMax","fPr"].forEach(i=>$(i).value="");$("fAv").checked=true;render()};
+$("ft").onclick=()=>$("side").classList.toggle("open");
+$("grid").onclick=e=>{const o=e.target.closest("[data-open]"),b=e.target.closest("[data-buy]"),ed=e.target.closest("[data-ed]"),fl=e.target.closest("[data-fl]");
+  if(b)buy(+b.dataset.buy);else if(ed)editID(+ed.dataset.ed);else if(fl)flip(+fl.dataset.fl);else if(o)openID(+o.dataset.open)};
+/* ---- detail ---- */
+function openID(id){const x=D.ids.find(i=>i.id===id),im=x.imgs.length?x.imgs:[ph],s=D.shop;
+  const R=[["Platform",x.platform],["Server",x.server],["Rank",x.rank],["Level",x.level],["Prime level",x.prime],["Account since",x.since],["Linked with",x.linked],["Avg delivery",s.delivery]].filter(r=>r[1]!==""&&r[1]!=null);
+  $("detP").innerHTML=`<div class="gal"><img id="gm" src="${im[0]}" alt=""><div class="th">${im.map((u,i)=>`<img src="${u}" data-g="${i}" alt="">`).join("")}</div></div>
+<h2>${esc(x.title)}</h2><div class="tbl">${R.map(r=>`<div><span>${r[0]}</span><b>${esc(r[1])}</b></div>`).join("")}</div>
+${x.det?`<p style="white-space:pre-line;color:var(--mute)">${esc(x.det)}</p>`:""}
+<div class="prot">🛡️ Payment verify hone ke baad hi ID deliver hoti hai. Support aur policy ke liye neeche Support section dekho.</div>
+<div class="pr"><b>${inr(x.price)}</b>${x.old>x.price?`<s>${inr(x.old)}</s>`:""}</div>
+<div class="row">${x.sold?"":`<button id="dBuy" style="flex:2">Buy Now</button>`}<button class="sec" id="dCl">Band karo</button></div>`;
+  $("dCl").onclick=()=>$("det").classList.remove("open");if($("dBuy"))$("dBuy").onclick=()=>{$("det").classList.remove("open");buy(id)};
+  $("detP").onclick=e=>{const g=e.target.closest("[data-g]");if(g)$("gm").src=g.src;else if(e.target.id==="gm"){$("zoomImg").src=e.target.src;$("zoom").classList.add("open")}};$("det").classList.add("open")}
+$("det").onclick=e=>{if(e.target.id==="det")e.target.classList.remove("open")};
+$("zoom").onclick=()=>$("zoom").classList.remove("open");
+/* ---- buy ---- */
+function buy(id){const x=D.ids.find(i=>i.id===id),s=D.shop,qr=x.qr||s.qr;
+  $("buyP").innerHTML=`<h3>${esc(x.title)}</h3><div class="big">${inr(x.price)}</div>
+${qr?`<img class="qr" src="${qr}" alt="Payment QR">`:""}
+<div class="row"><input readonly value="${esc(s.upi)}" aria-label="UPI ID"><button id="cp" style="flex:0 0 auto">Copy</button></div>
+<ol class="steps"><li>QR scan karke ${inr(x.price)} pay karo</li><li>Neeche apna 12 digit UTR number likho</li><li>WhatsApp khulega, wahan payment ka screenshot attach karke bhejo</li></ol>
+<div><label>UTR / Transaction ID (12 digit)</label><input id="utr" inputmode="numeric" maxlength="12" placeholder="Payment ke baad milne wala UTR"></div>
+<button class="lime" id="wab" style="width:100%">Payment ho gaya: WhatsApp par UTR + screenshot bhejo</button><button class="sec" id="cl">Band karo</button>`;
+  $("cp").onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(s.upi);toast("UPI ID copy ho gayi")};$("cl").onclick=()=>$("buy").classList.remove("open");
+  $("wab").onclick=()=>{const u=$("utr").value.replace(/\D/g,"");if(u.length!==12){toast("12 digit ka UTR number daalo",1);$("utr").focus();return}
+    const m="Payment kar diya hai.\nID: "+x.title+(x.rank?" ("+x.rank+", Level "+x.level+")":"")+"\nAmount: "+inr(x.price)+"\nUTR: "+u+"\nPayment screenshot is chat me bhej raha hu.";
+    window.open("https://wa.me/"+s.wa+"?text="+encodeURIComponent(m),"_blank")};$("buy").classList.add("open")}
+$("buy").onclick=e=>{if(e.target.id==="buy")e.target.classList.remove("open")};
+/* ---- admin ---- */
+$("adminLink").onclick=e=>{e.preventDefault();if(admin)openAdm();else{$("login").classList.add("open");$("lp").focus()}};
+$("lc").onclick=()=>$("login").classList.remove("open");
+const tryLogin=()=>{
+  if(LIVE){if(!auth){toast("Server connect ho raha hai, thodi der ruko",1);return}
+    auth.signInWithEmailAndPassword($("le").value.trim(),$("lp").value).then(()=>{$("lp").value="";$("login").classList.remove("open");openAdm()}).catch(()=>toast("Email ya password galat",1));return}
+  if($("lp").value===D.shop.pass){admin=true;sessionStorage.setItem("adm","1");$("lp").value="";$("login").classList.remove("open");render();openAdm()}else toast("Galat password",1)};
+$("lg").onclick=tryLogin;$("lp").onkeydown=e=>{if(e.key==="Enter")tryLogin()};
+function openAdm(){$("adm").classList.add("open");admView()}
+function closeAdm(){$("adm").classList.remove("open");render();head()}
+function logout(){if(auth)auth.signOut();admin=false;sessionStorage.removeItem("adm");closeAdm()}
+const lines=(v,a,b)=>v.split("\n").filter(l=>l.trim()).map(l=>{const p=l.split("|");return p.length>1?{[a]:p[0].trim(),[b]:p.slice(1).join("|").trim()}:{[a]:"-",[b]:l.trim()}});
+function admView(){
+  const a=D.ids,sold=a.filter(x=>x.sold),sum=l=>l.reduce((s,x)=>s+x.price,0),T=(k,l)=>`<button class="${tab===k?"":"sec"}" onclick="tab='${k}';admView()">${l}</button>`;
+  let h=`<div class="atop"><h3>Dashboard</h3>${T("home","Overview")}${T("ids","IDs")}${T("set","Settings")}<button class="sec" onclick="closeAdm()">Site dekho</button><button class="red" onclick="logout()">Logout</button></div><div class="wrap" style="padding-top:8px;padding-bottom:60px">`;
+  if(tab==="home")h+=`<div class="kpi"><div><b>${a.length}</b><span>Total IDs</span></div><div><b>${a.length-sold.length}</b><span>Available</span></div><div><b>${sold.length}</b><span>Sold</span></div><div><b>${inr(sum(sold))}</b><span>Sold value</span></div><div><b>${inr(sum(a.filter(x=>!x.sold)))}</b><span>Stock value</span></div></div>
+<div class="row"><button onclick="addID()">+ Nayi ID add karo</button>${LIVE?"":'<button class="sec" onclick="exportHTML()">Publish file</button>'}</div>
+<p style="color:var(--mute);margin-top:14px;font-size:14px">${LIVE?"<b>Live mode ON:</b> aapke changes turant sabhi customers ko dikhte hain.":"<b>Publish file</b> dabake naya HTML download karo aur host karo, tabhi customers ko changes dikhenge."}</p>`;
+  if(tab==="ids")h+=`<div class="row" style="margin:12px 0"><button onclick="addID()">+ Nayi ID add karo</button></div>`+a.map(x=>`<div class="tr"><img src="${x.imgs[0]||ph}" alt=""><div><b>${esc(x.title)}</b><br><small>${esc(x.rank)} · Lv ${esc(x.level)} · Prime ${esc(x.prime)} · ${inr(x.price)} · ${x.sold?"Sold":"Available"}</small></div><div class="row"><button class="sec" onclick="editID(${x.id})">Edit</button><button class="sec" onclick="flip(${x.id})">${x.sold?"Available":"Sold"}</button><button class="sec" onclick="dup(${x.id})">Copy</button><button class="red" onclick="del(${x.id})">Delete</button></div></div>`).join("");
+  if(tab==="set"){const s=D.shop,I=(id,l,k)=>`<div><label>${l}</label><input id="${id}" value="${esc(s[k])}"></div>`;h+=`<div class="fg">${I("sN","Shop ka naam","name")}${I("sG","Tagline","tag")}${I("sB","Badge","badge")}
+<div class="row">${I("sR","Rating","rating")}${I("sO","Orders done","orders")}${I("sC","Customers","cust")}</div><div class="row">${I("sD","Avg delivery","delivery")}${I("sU","UPI ID","upi")}</div>
+${I("sW","WhatsApp (91 ke saath, bina +)","wa")}
+<div><label>Default Payment QR (jis ID me alag QR nahi, usme ye dikhega)</label><input type="file" id="sQ" accept="image/*"><img id="sQi" class="qr" style="width:130px;margin:8px 0 0;${s.qr?"":"display:none"}" src="${s.qr}" alt=""></div>
+<div><label>Default theme</label><select id="sT"><option ${s.theme==="light"?"selected":""}>light</option><option ${s.theme==="night"?"selected":""}>night</option></select></div>
+${LIVE?"":`<div><label>Admin password</label><input id="sP" value="${esc(s.pass)}"></div>`}
+<div><label>Support aur policy (har line alag)</label><textarea id="sL" rows="5">${esc(s.policy)}</textarea></div>
+<div><label>Reviews (Naam | review)</label><textarea id="sV" rows="4">${esc(D.reviews.map(r=>r.n+" | "+r.t).join("\n"))}</textarea></div>
+<div><label>FAQ (Sawal | Jawab)</label><textarea id="sF" rows="4">${esc((s.faq||[]).map(r=>r.q+" | "+r.a).join("\n"))}</textarea></div>
+<button id="sv">Settings save karo</button><div class="row"><button class="sec" id="bk">Backup</button><button class="sec" id="rs">Restore</button></div><input type="file" id="imp" accept=".json" hidden></div>`}
+  $("adm").innerHTML=h+"</div>";
+  if(tab==="set"){let qr=D.shop.qr;
+    $("sQ").onchange=async e=>{qr=await compress(e.target.files[0],700);$("sQi").src=qr;$("sQi").style.display="block"};
+    $("bk").onclick=()=>dl("idmart-backup.json",JSON.stringify(D),"application/json");$("rs").onclick=()=>$("imp").click();
+    $("imp").onchange=e=>{const r=new FileReader();r.onload=()=>{try{D=JSON.parse(r.result);save();admView();toast("Restore ho gaya")}catch(x){toast("File galat hai",1)}};r.readAsText(e.target.files[0])};
+    $("sv").onclick=()=>{Object.assign(D.shop,{name:$("sN").value||"ID MART",tag:$("sG").value,badge:$("sB").value,rating:$("sR").value,orders:$("sO").value,cust:$("sC").value,delivery:$("sD").value,upi:$("sU").value,wa:$("sW").value.replace(/\D/g,""),qr,theme:$("sT").value,policy:$("sL").value,pass:($("sP")?$("sP").value:"")||D.shop.pass});
+      D.reviews=lines($("sV").value,"n","t");D.shop.faq=lines($("sF").value,"q","a");save();theme(D.shop.theme);head();toast("Save ho gaya")}}}
+function compress(f,max=900){return new Promise(r=>{const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=im.width*k;c.height=im.height*k;c.getContext("2d").drawImage(im,0,0,c.width,c.height);r(c.toDataURL("image/jpeg",.75))};im.src=fr.result};fr.readAsDataURL(f)})}
+function editID(id){cur=JSON.parse(JSON.stringify(D.ids.find(x=>x.id===id)));const T=(i,l,k,ex="")=>`<div><label>${l}</label><input id="${i}" value="${esc(cur[k])}" ${ex}></div>`;
+  $("editP").innerHTML=`<h3>ID details</h3>${T("eT","ID ka naam","title")}
+<div class="row"><div><label>Platform</label><select id="eA"><option ${cur.platform!=="iOS"?"selected":""}>Android</option><option ${cur.platform==="iOS"?"selected":""}>iOS</option></select></div>${T("eS2","Server","server",'list="sv" placeholder="India"')}</div><datalist id="sv"><option>India</option><option>Bangladesh</option><option>Indonesia</option><option>Global</option></datalist>
+<div class="row">${T("eR","Rank","rank",'placeholder="Heroic / Grandmaster"')}${T("eL","Level","level",'inputmode="numeric"')}</div>
+<div class="row">${T("eM","Prime Level","prime",'inputmode="numeric"')}${T("eY","Account since (year)","since",'inputmode="numeric"')}</div>
+${T("eK","Linked with (Facebook / Google / X / Guest)","linked")}
+<div class="row"><div><label>Price ₹</label><input id="eP" type="number" inputmode="numeric" value="${cur.price}"></div><div><label>Purana price ₹ (optional)</label><input id="eO" type="number" inputmode="numeric" value="${cur.old||""}"></div></div>
+<div><label>Extra details (optional)</label><textarea id="eD" rows="3">${esc(cur.det)}</textarea></div>
+<div><label class="chk"><input type="checkbox" id="eH" ${cur.hot?"checked":""}> HOT tag lagao</label></div>
+<div><label>ID ki photos (login/password wali screen kabhi mat dalo)</label><div class="thumbs" id="eI"></div><input type="file" id="eF" accept="image/*" multiple style="margin-top:8px"></div>
+<div><label>Is ID ka Payment QR (khali = Settings wala QR)</label><input type="file" id="eQ" accept="image/*"><img id="eQi" class="qr" style="width:130px;margin:8px 0 0;${cur.qr?"":"display:none"}" src="${cur.qr||""}" alt=""></div>
+<div class="row"><button id="eS">Save</button><button class="sec" id="eC">Cancel</button></div>`;
+  $("eQ").onchange=async e=>{cur.qr=await compress(e.target.files[0],700);$("eQi").src=cur.qr;$("eQi").style.display="block"};
+  thumbs();$("eF").onchange=async e=>{for(const f of e.target.files)cur.imgs.push(await compress(f));thumbs()};$("eC").onclick=()=>$("edit").classList.remove("open");
+  $("eS").onclick=()=>{Object.assign(cur,{title:$("eT").value.trim()||"ID",platform:$("eA").value,server:$("eS2").value.trim(),rank:$("eR").value.trim(),level:$("eL").value.trim(),prime:$("eM").value.trim(),since:$("eY").value.trim(),linked:$("eK").value.trim(),price:Math.max(0,+$("eP").value||0),old:+$("eO").value||0,det:$("eD").value,hot:$("eH").checked});
+    D.ids=D.ids.map(x=>x.id===cur.id?cur:x);save();$("edit").classList.remove("open");render();if(inAdm())admView();toast("Save ho gaya")};$("edit").classList.add("open")}
+function thumbs(){$("eI").innerHTML=cur.imgs.map((u,i)=>`<div><img src="${u}" alt=""><span data-rm="${i}">×</span></div>`).join("")||'<small style="color:var(--mute)">Abhi koi photo nahi</small>';
+  document.querySelectorAll("[data-rm]").forEach(s=>s.onclick=()=>{cur.imgs.splice(+s.dataset.rm,1);thumbs()})}
+function addID(){const n={id:Date.now(),title:"Nayi ID",platform:"Android",server:"India",rank:"",level:"",prime:"",since:"",linked:"",price:0,old:0,det:"",imgs:[],qr:"",sold:false,hot:false};D.ids.unshift(n);save();render();editID(n.id)}
+function dup(id){const x=JSON.parse(JSON.stringify(D.ids.find(i=>i.id===id)));x.id=Date.now();x.title+=" (copy)";x.sold=false;D.ids.unshift(x);save();render();admView()}
+let delArm=0;function del(id){if(delArm!==id){delArm=id;toast("Delete karne ke liye dobara Delete dabao",1);setTimeout(()=>{if(delArm===id)delArm=0},3000);return}delArm=0;D.ids=D.ids.filter(x=>x.id!==id);save();render();if(inAdm())admView()}
+function flip(id){const x=D.ids.find(i=>i.id===id);x.sold=!x.sold;save();render();if(inAdm())admView()}
+async function dl(n,t,m){try{const d=await claude.use("downloads");if(!d){toast("Download yahan available nahi hai",1);return}await d.save({filename:n,data:t})}catch(e){if(!e||e.code!=="declined")toast("Download nahi hua",1)}}
+function exportHTML(){const c=document.documentElement.cloneNode(true);
+  c.querySelectorAll(".open").forEach(e=>e.classList.remove("open"));["grid","adm","buyP","editP","detP"].forEach(i=>c.querySelector("#"+i).innerHTML="");
+  c.querySelector("#toast").removeAttribute("style");c.setAttribute("data-t",D.shop.theme);
+  const data=JSON.stringify(D).replace(/</g,"\\u003c");
+  dl("index.html","<!DOCTYPE html>\n"+c.outerHTML.replace(/(<script id="seed" type="application\/json">)[\s\S]*?(<\/script>)/,(m,a,b)=>a+data+b),"text/html");toast("Naya index.html download hua - ise host karo")}
+let sv;try{sv=localStorage.getItem("idmart_theme")}catch(e){}
+theme(sv||D.shop.theme);head();render();
+if(LIVE){$("le").hidden=false;$("lp").inputMode="text";fbInit()}
+</script>
+</body>
+</html>
